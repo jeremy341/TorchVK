@@ -22,6 +22,7 @@ If a separate implementation is justified, [the architecture notes](docs/ARCHITE
 - [Project charter and acceptance gates](docs/PROJECT_CHARTER.md)
 - [Related work and prior-art notes](docs/RELATED_WORK.md)
 - [Milestones and roadmap](docs/ROADMAP.md)
+- [First hands-on learning sessions](docs/LEARNING.md#first-ten-hands-on-sessions)
 - [Benchmark protocol](docs/EVALUATION.md) and [experiment template](docs/EXPERIMENT_TEMPLATE.md)
 - [Decision log](docs/DECISIONS.md)
 - [Full documentation index](docs/INDEX.md) and [contributor instructions](AGENTS.md)
