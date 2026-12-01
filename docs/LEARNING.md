@@ -2,6 +2,25 @@
 
 Read what you need for the **next experiment**, rather than mastering all Vulkan graphics.
 
+## First ten hands-on sessions
+
+Use these as checkpoints, not dates. Keep exercise code separate until it belongs in an experiment, and save the command, expected result and actual result for each exercise.
+
+| Session | Build or practice | What to keep |
+| --- | --- | --- |
+| 1 | Read the [project charter](PROJECT_CHARTER.md), [related work](RELATED_WORK.md) and [current decisions](DECISIONS.md). | A note that separates upstream reports, local evidence and plans. |
+| 2 | Practice basic PowerShell and Git commands; identify the compiler, CMake and GPU tools you will need. | A short version inventory with the commands that produced it. |
+| 3 | Compile a one-file C++ program with warnings enabled. | The build command and output. |
+| 4 | Write a unit converter with simple input checks. | A few valid and invalid examples. |
+| 5 | Split the converter into small functions and step through one bug in a debugger. | What the debugger showed and why the fix works. |
+| 6 | Use `std::vector` to store values and calculate a minimum, maximum and average. | A test for empty input and a small case you can check by hand. |
+| 7 | Write a CPU vector addition and dot product. | Tests for zero, one and several elements. |
+| 8 | Write a small row-major CPU matrix multiply. | Hand-checked rectangular examples and an invalid-shape case. |
+| 9 | Give the CPU exercises a small CMake build and rebuild in a clean output directory. | Configure and build commands that work from a clean checkout. |
+| 10 | Explain the data flow, ownership and error paths without consulting a complete solution. | One question to answer before starting Vulkan compute. |
+
+Next, follow the Vulkan compute reading below and compare the first shader's output against a CPU reference. Use the [evaluation protocol](EVALUATION.md) before collecting performance numbers.
+
 ## Foundations
 - C++20 and memory ownership/RAII: https://www.learncpp.com/
 - CMake: https://cmake.org/cmake/help/latest/guide/tutorial/
